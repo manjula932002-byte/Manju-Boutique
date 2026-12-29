@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manju Boutique | Traditional &amp; Modern Couture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="site-header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Manju Boutique Home">
+        <span class="brand-monogram">M</span>
+        <div class="brand-text">
+          <span class="brand-name">Manju Boutique</span>
+          <span class="brand-tagline">Heritage &amp; Couture</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#collections" class="nav-link">Collections</a></li>
+          <li><a href="#aari-work" class="nav-link">Aari Work</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Home / Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow reveal">Handcrafted Elegance</p>
+        <h1 class="hero-title reveal">
+          Where Timeless Tradition Meets <em>Modern Grace</em>
+        </h1>
+        <p class="hero-subtitle reveal">
+          Bespoke bridal blouses, intricate Aari embroidery, and curated designer silhouettes tailored to celebrate your unique story.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#collections" class="btn btn-primary">Explore Collections</a>
+          <a href="#aari-work" class="btn btn-outline">Discover Aari Craft</a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- 2. About Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-frame">
+            <div class="about-art">
+              <svg viewBox="0 0 320 400" class="boutique-svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#E5C573" />
+                    <stop offset="50%" stop-color="#C9A24D" />
+                    <stop offset="100%" stop-color="#9B7729" />
+                  </linearGradient>
+                </defs>
+                <rect x="16" y="16" width="288" height="368" rx="144" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" />
+                <rect x="28" y="28" width="264" height="344" rx="132" fill="none" stroke="url(#goldGrad)" stroke-width="0.75" stroke-dasharray="4 4" />
+                <circle cx="160" cy="145" r="46" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" />
+                <path d="M160 85 L172 115 L204 115 L178 134 L188 165 L160 146 L132 165 L142 134 L116 115 L148 115 Z" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" />
+                <path d="M90 250 Q160 210 230 250 T160 320 Q90 290 90 250 Z" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" />
+                <text x="160" y="280" text-anchor="middle" fill="#FAF6F0" font-family="Cormorant Garamond, serif" font-size="22" letter-spacing="3">MANJU</text>
+                <text x="160" y="302" text-anchor="middle" fill="#C9A24D" font-family="Plus Jakarta Sans, sans-serif" font-size="9" letter-spacing="4">ATELIER</text>
+              </svg>
+            </div>
+            <div class="about-badge">
+              <span class="badge-number">100%</span>
+              <span class="badge-text">Bespoke Tailoring</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title">Crafting Heirloom Silhouettes with Soul</h2>
+          <p class="section-lead">
+            Manju Boutique is a sanctuary for women who cherish the richness of Indian textile heritage paired with contemporary tailoring.
+          </p>
+          <p class="body-text">
+            Every garment that leaves our atelier is thoughtfully designed—from selecting sumptuous silks and breathable weaves to hand-finishing each seam. Whether it is a grand bridal trousseau or a sleek modern blouse for an evening celebration, we believe in precision, comfort, and understated luxury.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">&#10022;</span>
+              <div>
+                <h3>Custom Fit</h3>
+                <p>Patterned individually for effortless poise.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">&#10022;</span>
+              <div>
+                <h3>Artisan Detailing</h3>
+                <p>Hand-embroidered motifs &amp; fine finishes.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Collections Section -->
+    <section class="section collections-section" id="collections">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-label">Curated Styles</span>
+          <h2 class="section-title">Signature Collections</h2>
+          <p class="section-subtitle">
+            Explore our four signature lines, crafted for weddings, festivities, and modern elegance.
+          </p>
+        </div>
+
+        <div class="collections-grid">
+          <article class="collection-card reveal">
+            <div class="card-media media-traditional">
+              <span class="card-tag">Heritage</span>
+            </div>
+            <div class="card-body">
+              <h3>Traditional</h3>
+              <p>Classic temple borders, rich Kanjeevaram pairings, and timeless ethnic cuts that honour cultural roots.</p>
+              <a href="#gallery" class="card-link">View Designs <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="collection-card reveal">
+            <div class="card-media media-bridal">
+              <span class="card-tag">Trousseau</span>
+            </div>
+            <div class="card-body">
+              <h3>Bridal</h3>
+              <p>Opulent maroon and gold ensembles adorned with zardozi, pearls, and regal motifs for your special day.</p>
+              <a href="#gallery" class="card-link">View Designs <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="collection-card reveal">
+            <div class="card-media media-designer">
+              <span class="card-tag">Couture</span>
+            </div>
+            <div class="card-body">
+              <h3>Designer</h3>
+              <p>Statement silhouettes, sculpted necklines, and bespoke draping crafted for receptions and celebrations.</p>
+              <a href="#gallery" class="card-link">View Designs <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="collection-card reveal">
+            <div class="card-media media-modern">
+              <span class="card-tag">Contemporary</span>
+            </div>
+            <div class="card-body">
+              <h3>Modern Blouses</h3>
+              <p>Minimalist cuts, sheer sleeves, geometric backs, and effortless Indo-western styling for everyday grace.</p>
+              <a href="#gallery" class="card-link">View Designs <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Aari Work Section -->
+    <section class="section aari-section" id="aari-work">
+      <div class="container">
+        <div class="aari-wrapper">
+          <div class="aari-info reveal">
+            <span class="section-label">Artisan Craft</span>
+            <h2 class="section-title">Intricate Aari Embroidery</h2>
+            <p class="body-text">
+              Our master artisans bring centuries-old Aari needlework to life using fine silk threads, antique zari, beads, and sequins. Each motif is hand-worked on wooden frames to achieve unmatched depth and delicacy.
+            </p>
+            <ul class="aari-list">
+              <li><span>&#9670;</span> Bridal Zardozi &amp; Kasab Motifs</li>
+              <li><span>&#9670;</span> Delicate Floral &amp; Paisley Borders</li>
+              <li><span>&#9670;</span> Pearl, Cutdana &amp; Mirror Embellishments</li>
+              <li><span>&#9670;</span> Custom Sleeve &amp; Back-Neck Storyboards</li>
+            </ul>
+            <a href="#contact" class="btn btn-gold">Request Custom Aari</a>
+          </div>
+
+          <div class="aari-cards reveal">
+            <div class="aari-feature">
+              <span class="aari-step">01</span>
+              <h3>Design Sketching</h3>
+              <p>Personalized motif placement tailored to your saree or lehenga.</p>
+            </div>
+            <div class="aari-feature">
+              <span class="aari-step">02</span>
+              <h3>Thread &amp; Zari Selection</h3>
+              <p>Color-matched silk threads and antique gold metallic accents.</p>
+            </div>
+            <div class="aari-feature">
+              <span class="aari-step">03</span>
+              <h3>Hand-Worked Precision</h3>
+              <p>Hours of meticulous chain-stitching for heirloom durability.</p>
+            </div>
+            <div class="aari-feature">
+              <span class="aari-step">04</span>
+              <h3>Tailored Finishing</h3>
+              <p>Structured lining and seamless fitting for all-day comfort.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-label">Lookbook</span>
+          <h2 class="section-title">Fashion Gallery</h2>
+          <p class="section-subtitle">
+            A glimpse into our bespoke creations, embroidery textures, and signature silhouettes.
+          </p>
+        </div>
+
+        <div class="gallery-filters reveal" role="tablist" aria-label="Gallery Categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="bridal" role="tab" aria-selected="false">Bridal</button>
+          <button class="filter-btn" data-filter="aari" role="tab" aria-selected="false">Aari Work</button>
+          <button class="filter-btn" data-filter="modern" role="tab" aria-selected="false">Modern</button>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal" data-category="bridal">
+            <div class="gallery-art art-1">
+              <span class="art-motif">&#10047;</span>
+            </div>
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Bridal</span>
+              <h3>Royal Maroon Zardozi</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="aari">
+            <div class="gallery-art art-2">
+              <span class="art-motif">&#10023;</span>
+            </div>
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Aari Work</span>
+              <h3>Peacock &amp; Paisley Sleeve</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="modern">
+            <div class="gallery-art art-3">
+              <span class="art-motif">&#9672;</span>
+            </div>
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Modern</span>
+              <h3>Sheer Organza Boat-Neck</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="bridal">
+            <div class="gallery-art art-4">
+              <span class="art-motif">&#10048;</span>
+            </div>
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Bridal</span>
+              <h3>Temple Gold Brocade</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="aari">
+            <div class="gallery-art art-5">
+              <span class="art-motif">&#10038;</span>
+            </div>
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Aari Work</span>
+              <h3>Pearl &amp; Cutdana Back</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="modern">
+            <div class="gallery-art art-6">
+              <span class="art-motif">&#9670;</span>
+            </div>
+            <figcaption class="gallery-overlay">
+              <span class="gallery-cat">Modern</span>
+              <h3>Structured Silk Corset</h3>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Why Choose Us Section -->
+    <section class="section why-section" id="why-us">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-label">The Manju Promise</span>
+          <h2 class="section-title">Why Choose Us</h2>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">&#9830;</div>
+            <h3>Impeccable Fit</h3>
+            <p>Tailored to your exact measurements with thoughtful seam allowances and breathable linings.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">&#10022;</div>
+            <h3>Authentic Craftsmanship</h3>
+            <p>Genuine hand-worked Aari and zardozi embroidery crafted by skilled artisans.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">&#9733;</div>
+            <h3>Curated Fabrics</h3>
+            <p>Handpicked silks, raw cottons, and organzas that drape gracefully and last for years.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">&#10047;</div>
+            <h3>Timely Delivery</h3>
+            <p>Dedicated schedules so your bridal and festive outfits are ready well ahead of your event.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Customer Reviews Section -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-label">Client Love</span>
+          <h2 class="section-title">Customer Reviews</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <blockquote class="review-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-text">
+              "My bridal blouse had the most delicate Aari work I have ever seen. The fit was effortless from the very first trial."
+            </p>
+            <footer class="review-author">
+              <span class="author-name">Ananya R.</span>
+              <span class="author-tag">Bridal Trousseau</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-text">
+              "They understood my preference for minimal, modern silhouettes while keeping the traditional silk intact. Truly premium."
+            </p>
+            <footer class="review-author">
+              <span class="author-name">Meera K.</span>
+              <span class="author-tag">Designer Collection</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-text">
+              "Exceptional attention to detail and warm service. Every festive outfit I have ordered here receives endless compliments."
+            </p>
+            <footer class="review-author">
+              <span class="author-name">Divya S.</span>
+              <span class="author-tag">Festive &amp; Aari</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-container">
+        <div class="contact-intro reveal">
+          <span class="section-label">Get in Touch</span>
+          <h2 class="section-title">Begin Your Bespoke Journey</h2>
+          <p class="body-text">
+            Have a custom design in mind or looking for bridal styling? Send us a general inquiry and our design team will guide you through fabrics, motifs, and timelines.
+          </p>
+          <div class="contact-note">
+            <p><strong>Atelier Hours:</strong> Monday – Saturday, 10:00 AM – 7:00 PM</p>
+            <p><strong>Consultations:</strong> By appointment for bridal &amp; custom Aari</p>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="visitor-name">Your Name</label>
+            <input type="text" id="visitor-name" name="name" placeholder="Enter your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-type">Collection Interest</label>
+            <select id="inquiry-type" name="interest" required>
+              <option value="" disabled selected>Select a category</option>
+              <option value="traditional">Traditional Collection</option>
+              <option value="bridal">Bridal Trousseau</option>
+              <option value="designer">Designer &amp; Modern Blouses</option>
+              <option value="aari">Custom Aari Embroidery</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="visitor-message">Design Notes</label>
+            <textarea
+              id="visitor-message"
+              name="message"
+              rows="4"
+              placeholder="Share your preferred colours, occasion, or styling ideas..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">Manju Boutique</span>
+        <p>Celebrating timeless Indian craftsmanship and modern silhouettes.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#aari-work">Aari Work</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Client Care</h4>
+        <ul>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+          <li><a href="#contact">Design Inquiry</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="year"></span> Manju Boutique. All rights reserved.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
